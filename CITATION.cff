@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint and the version of the Lean proofs you used."
+type: software
+title: "Exact-one hypergraphs"
+authors:
+  - name: "a-bit-thinker"
+repository-code: "https://github.com/a-bit-thinker/exact-one-hypergraphs"
+version: "1.0.0"
+date-released: "2026-12-26"
+preferred-citation:
+  type: unpublished
+  title: "The first failure of the divisor bound for exact-one hypergraphs and the growth of its discrepancy"
+  authors:
+    - name: "a-bit-thinker"
+  year: 2026
+  url: "https://github.com/a-bit-thinker/exact-one-hypergraphs/blob/v1.0.0/paper/exact-one.pdf"
